@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "category": "Development",
+    "skills": [
+      "React.js",
+      "TypeScript",
+      "Python",
+      "Node.js",
+      "Firebase",
+      "REST APIs",
+      "Git"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Design",
+    "skills": [
+      "UI / UX Design",
+      "Graphic Design",
+      "Figma",
+      "Branding",
+      "Print Design",
+      "Visual Identity"
+    ]
+  }
+]
