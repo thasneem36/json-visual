@@ -1,5 +1,7 @@
 # JSON Visual Editor
 
+**Live demo → [https://thasneem36.github.io/json-visual](https://thasneem36.github.io/json-visual)**
+
 A dark, minimal, developer-tool–style JSON editor that runs entirely in the browser. Drop any JSON file and get an auto-generated form UI with a live syntax-highlighted preview — no backend, no account, no data leaves your machine.
 
 ---
